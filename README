@@ -1,1 +1,54 @@
+# Exam Tickets
+
+A Python project for generating exam ticket numbers for students.
+
+## Features
+
+- Load students manually from console input
+- Generate ticket numbers randomly within a user-provided range
+- Display results in a formatted table
+- Save assignments to Excel (`.xlsx`) or text (`.txt`)
+- Includes both command-line and web UI versions
+
+## Files
+
+- `tickets.py` — command-line ticket generator
+- `tickets_gui.py` — Tkinter GUI version (requires Tk support)
+- `tickets_web.py` — Streamlit web UI version
+
+## Requirements
+
+- Python 3.8+
+- `pandas`
+- `openpyxl`
+- `tabulate`
+- `colorama`
+- `streamlit` (for `tickets_web.py` only)
+
+Install dependencies:
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install pandas openpyxl tabulate colorama streamlit
+```
+
+## Usage
+
+Run the command-line version:
+
+```bash
+python3 tickets.py
+```
+
+Run the web app:
+
+```bash
+streamlit run tickets_web.py
+```
+
+## Notes
+
+- Use a virtual environment before installing dependencies.
+- Save Excel exports from the app to preserve generated ticket assignments.
 
